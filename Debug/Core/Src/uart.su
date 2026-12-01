@@ -1,0 +1,5 @@
+uart.c:22:9:buffer_is_flag	4	static
+uart.c:27:6:reset_flag	4	static
+uart.c:32:6:get_rx_msg	16	static
+uart.c:48:6:command_parser_fsm	4	static
+uart.c:89:6:uart_communication_fsm	8	static
